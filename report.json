@@ -1,0 +1,113 @@
+{
+  "issues": [
+    {
+      "id": 1,
+      "package": "numpy",
+      "original_version": "1.24.0",
+      "updated_version": "2.1.3",
+      "reason": "Old minor version; upgrading to NumPy 2.x improves performance and compatibility with modern pandas and SciPy releases."
+    },
+    {
+      "id": 2,
+      "package": "pandas",
+      "original_version": "1.5.0",
+      "updated_version": "2.2.3",
+      "reason": "1.x is outdated and lacks performance + security improvements; 2.2.x is the current stable branch."
+    },
+    {
+      "id": 3,
+      "package": "matplotlib",
+      "original_version": "3.5.0",
+      "updated_version": "3.8.1",
+      "reason": "Update to a newer stable release with bug fixes and security patches."
+    },
+    {
+      "id": 4,
+      "package": "requests",
+      "original_version": "2.25.0",
+      "updated_version": "2.31.0",
+      "reason": "2.25.0 is several years old and has known issues; 2.31.0 is the recommended stable release."
+    },
+    {
+      "id": 5,
+      "package": "pyyaml",
+      "original_version": "5.3.1",
+      "updated_version": "6.0",
+      "reason": "Older PyYAML versions contain unsafe loaders and security vulnerabilities; 6.0 includes secure defaults."
+    },
+    {
+      "id": 6,
+      "package": "scipy",
+      "original_version": "1.9.0",
+      "updated_version": "1.11.1",
+      "reason": "Update to a recent stable SciPy with performance and compatibility improvements."
+    },
+    {
+      "id": 7,
+      "package": "regex",
+      "original_version": "2021.4.4",
+      "updated_version": "2023.8.8",
+      "reason": "Old release; updated to a maintained version with bug fixes."
+    },
+    {
+      "id": 8,
+      "package": "tqdm",
+      "original_version": "4.32.0",
+      "updated_version": "4.65.0",
+      "reason": "Old minor version; the update provides bug fixes and clearer progress output."
+    },
+    {
+      "id": 9,
+      "package": "lxml",
+      "original_version": "4.6.1",
+      "updated_version": "4.9.3",
+      "reason": "Update to a modern lxml to avoid vulnerabilities in older versions."
+    },
+    {
+      "id": 10,
+      "package": "typing_extensions",
+      "original_version": "3.7.4",
+      "updated_version": "4.9.0",
+      "reason": "3.7.4 is ancient and incompatible with newer Python features; update to current backports."
+    }
+    ,
+    {
+      "id": 11,
+      "package": "requirements.txt",
+      "original_version": "(was updated to modern pins)",
+      "updated_version": "reverted to original pinned versions",
+      "reason": "User requested to revert changes and restore original pinned package versions."
+    }
+    ,
+    {
+      "id": 12,
+      "package": "requirements.txt",
+      "original_version": "reverted 1.24.0 / 1.x pins",
+      "updated_version": "numpy/pandas/etc. pinned for Python 3.14 (numpy==2.3.5, pandas==2.3.3, matplotlib==3.10.7, pyyaml==6.0.3, etc.)",
+      "reason": "User's system uses Python 3.14; updated pins to versions that provide pre-built wheels for Python 3.14 so packages can install and tests can run." 
+    }
+    ,
+    {
+      "id": 13,
+      "package": "scipy",
+      "original_version": "1.9.0",
+      "updated_version": "removed",
+      "reason": "Scipy wheel not available in this environment for Python 3.14; removed from requirements to allow test run (tests do not require SciPy)."
+    },
+    {
+      "id": 14,
+      "package": "regex",
+      "original_version": "2021.4.4",
+      "updated_version": "2025.11.3",
+      "reason": "Adjusted to a version available in this environment's package index that supports Python 3.14.
+    }
+    ,
+    {
+      "id": 15,
+      "package": "lxml",
+      "original_version": "4.6.1",
+      "updated_version": "6.0.2",
+      "reason": "Adjusted lxml to a version available for Python 3.14 in the environment package index."
+    }
+  ]
+}
