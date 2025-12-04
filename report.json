@@ -1,0 +1,74 @@
+{
+  "issues": [
+    {
+      "id": 1,
+      "package": "numpy",
+      "original_version": "1.24.0",
+      "updated_version": "1.26.4",
+      "reason": "Old minor release; update brings bug/security fixes and improved compatibility with new pandas versions."
+    },
+    {
+      "id": 2,
+      "package": "pandas",
+      "original_version": "1.5.0",
+      "updated_version": "2.2.3",
+      "reason": "Outdated 1.x series; modern 2.x offers performance, bug fixes and security improvements."
+    },
+    {
+      "id": 3,
+      "package": "matplotlib",
+      "original_version": "3.5.0",
+      "updated_version": "3.8.1",
+      "reason": "Older plotting library version with known bugs; update ensures better support and security patches."
+    },
+    {
+      "id": 4,
+      "package": "requests",
+      "original_version": "2.25.0",
+      "updated_version": "2.31.0",
+      "reason": "2.25.x contains several security vulnerabilities; later 2.3x releases include fixes and TLS improvements."
+    },
+    {
+      "id": 5,
+      "package": "pyyaml",
+      "original_version": "5.3.1",
+      "updated_version": "6.0",
+      "reason": "PyYAML 5.x has unsafe load patterns and CVEs; 6.x removes deprecated APIs and fixes security issues."
+    },
+    {
+      "id": 6,
+      "package": "scipy",
+      "original_version": "1.9.0",
+      "updated_version": "1.11.2",
+      "reason": "Older SciPy has bugs and incompatibilities; update improves stability and performance."
+    },
+    {
+      "id": 7,
+      "package": "regex",
+      "original_version": "2021.4.4",
+      "updated_version": "2023.11.22",
+      "reason": "Old regex releases can miss performance and bug fixes; newer versions are more robust."
+    },
+    {
+      "id": 8,
+      "package": "tqdm",
+      "original_version": "4.32.0",
+      "updated_version": "4.66.1",
+      "reason": "Very old tqdm release; update improves reliability and adds bug fixes."
+    },
+    {
+      "id": 9,
+      "package": "lxml",
+      "original_version": "4.6.1",
+      "updated_version": "4.9.3",
+      "reason": "lxml 4.6.x has past security fixes; updating prevents XML parsing vulnerabilities."
+    },
+    {
+      "id": 10,
+      "package": "typing_extensions",
+      "original_version": "3.7.4",
+      "updated_version": "4.8.0",
+      "reason": "Very old typing_extensions; newer versions support typed features and Python compatibility."
+    }
+  ]
+}

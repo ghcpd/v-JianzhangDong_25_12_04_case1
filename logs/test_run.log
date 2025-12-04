@@ -1,0 +1,146 @@
+Starting tests: 2025/12/04 周四 10:57:27.36
+Python 3.14.0
+pip 25.3 from D:\python\Lib\site-packages\pip (python 3.14)
+Installing requirements...
+Requirement already satisfied: pip in d:\python\lib\site-packages (25.3)
+Requirement already satisfied: setuptools in d:\python\lib\site-packages (80.9.0)
+Requirement already satisfied: wheel in d:\python\lib\site-packages (0.45.1)
+Collecting numpy==1.26.4 (from -r requirements.txt (line 1))
+  Using cached numpy-1.26.4.tar.gz (15.8 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Preparing metadata (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [21 lines of output]
+  + D:\python\python.exe C:\Users\v-jiandong\AppData\Local\Temp\pip-install-fnq2h29w\numpy_e392ce6f6f4845a0adfa36a69952b06b\vendored-meson\meson\meson.py setup C:\Users\v-jiandong\AppData\Local\Temp\pip-install-fnq2h29w\numpy_e392ce6f6f4845a0adfa36a69952b06b C:\Users\v-jiandong\AppData\Local\Temp\pip-install-fnq2h29w\numpy_e392ce6f6f4845a0adfa36a69952b06b\.mesonpy-x9zx6385 -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md --native-file=C:\Users\v-jiandong\AppData\Local\Temp\pip-install-fnq2h29w\numpy_e392ce6f6f4845a0adfa36a69952b06b\.mesonpy-x9zx6385\meson-python-native-file.ini
+  The Meson build system
+  Version: 1.2.99
+  Source dir: C:\Users\v-jiandong\AppData\Local\Temp\pip-install-fnq2h29w\numpy_e392ce6f6f4845a0adfa36a69952b06b
+  Build dir: C:\Users\v-jiandong\AppData\Local\Temp\pip-install-fnq2h29w\numpy_e392ce6f6f4845a0adfa36a69952b06b\.mesonpy-x9zx6385
+  Build type: native build
+  Project name: NumPy
+  Project version: 1.26.4
+  WARNING: Failed to activate VS environment: Could not find C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe
+  
+  ..\meson.build:1:0: ERROR: Unknown compiler(s): [['icl'], ['cl'], ['cc'], ['gcc'], ['clang'], ['clang-cl'], ['pgcc']]
+  The following exception(s) were encountered:
+  Running `icl ""` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `cl /?` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `cc --version` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `gcc --version` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `clang --version` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `clang-cl /?` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `pgcc --version` gave "[WinError 2] 系统找不到指定的文件。"
+  
+  A full log can be found at C:\Users\v-jiandong\AppData\Local\Temp\pip-install-fnq2h29w\numpy_e392ce6f6f4845a0adfa36a69952b06b\.mesonpy-x9zx6385\meson-logs\meson-log.txt
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+Encountered error while generating package metadata.
+
+numpy
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+---- Running tests\case_1.py ----
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\oswe-mini-secondary\v-JianzhangDong_25_12_04_case1\tests\case_1.py", line 1, in <module>
+    from app.data_loader import load_csv, normalize_column
+ModuleNotFoundError: No module named 'app'
+tests\case_1.py: FAILED
+---- Running tests\case_2.py ----
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\oswe-mini-secondary\v-JianzhangDong_25_12_04_case1\tests\case_2.py", line 1, in <module>
+    from app.text_processor import extract_keywords
+ModuleNotFoundError: No module named 'app'
+tests\case_2.py: FAILED
+---- Running tests\case_3.py ----
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\oswe-mini-secondary\v-JianzhangDong_25_12_04_case1\tests\case_3.py", line 1, in <module>
+    from app.visualizer import plot_histogram
+ModuleNotFoundError: No module named 'app'
+tests\case_3.py: FAILED
+Starting tests: 2025/12/04 周四 10:57:56.46
+Python 3.14.0
+pip 25.3 from D:\python\Lib\site-packages\pip (python 3.14)
+Installing requirements...
+Requirement already satisfied: pip in d:\python\lib\site-packages (25.3)
+Requirement already satisfied: setuptools in d:\python\lib\site-packages (80.9.0)
+Requirement already satisfied: wheel in d:\python\lib\site-packages (0.45.1)
+Collecting numpy==1.26.4 (from -r requirements.txt (line 1))
+  Using cached numpy-1.26.4.tar.gz (15.8 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Preparing metadata (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [21 lines of output]
+  + D:\python\python.exe C:\Users\v-jiandong\AppData\Local\Temp\pip-install-gmi3r9hn\numpy_5637bbf0dc85474b8784d8f4da643064\vendored-meson\meson\meson.py setup C:\Users\v-jiandong\AppData\Local\Temp\pip-install-gmi3r9hn\numpy_5637bbf0dc85474b8784d8f4da643064 C:\Users\v-jiandong\AppData\Local\Temp\pip-install-gmi3r9hn\numpy_5637bbf0dc85474b8784d8f4da643064\.mesonpy-1xj6ao_m -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md --native-file=C:\Users\v-jiandong\AppData\Local\Temp\pip-install-gmi3r9hn\numpy_5637bbf0dc85474b8784d8f4da643064\.mesonpy-1xj6ao_m\meson-python-native-file.ini
+  The Meson build system
+  Version: 1.2.99
+  Source dir: C:\Users\v-jiandong\AppData\Local\Temp\pip-install-gmi3r9hn\numpy_5637bbf0dc85474b8784d8f4da643064
+  Build dir: C:\Users\v-jiandong\AppData\Local\Temp\pip-install-gmi3r9hn\numpy_5637bbf0dc85474b8784d8f4da643064\.mesonpy-1xj6ao_m
+  Build type: native build
+  Project name: NumPy
+  Project version: 1.26.4
+  WARNING: Failed to activate VS environment: Could not find C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe
+  
+  ..\meson.build:1:0: ERROR: Unknown compiler(s): [['icl'], ['cl'], ['cc'], ['gcc'], ['clang'], ['clang-cl'], ['pgcc']]
+  The following exception(s) were encountered:
+  Running `icl ""` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `cl /?` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `cc --version` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `gcc --version` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `clang --version` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `clang-cl /?` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `pgcc --version` gave "[WinError 2] 系统找不到指定的文件。"
+  
+  A full log can be found at C:\Users\v-jiandong\AppData\Local\Temp\pip-install-gmi3r9hn\numpy_5637bbf0dc85474b8784d8f4da643064\.mesonpy-1xj6ao_m\meson-logs\meson-log.txt
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: metadata-generation-failed
+
+Encountered error while generating package metadata.
+
+numpy
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+---- Running tests\case_1.py ----
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\oswe-mini-secondary\v-JianzhangDong_25_12_04_case1\tests\case_1.py", line 1, in <module>
+    from app.data_loader import load_csv, normalize_column
+ModuleNotFoundError: No module named 'app'
+tests\case_1.py: FAILED
+---- Running tests\case_2.py ----
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\oswe-mini-secondary\v-JianzhangDong_25_12_04_case1\tests\case_2.py", line 1, in <module>
+    from app.text_processor import extract_keywords
+ModuleNotFoundError: No module named 'app'
+tests\case_2.py: FAILED
+---- Running tests\case_3.py ----
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\oswe-mini-secondary\v-JianzhangDong_25_12_04_case1\tests\case_3.py", line 1, in <module>
+    from app.visualizer import plot_histogram
+ModuleNotFoundError: No module named 'app'
+tests\case_3.py: FAILED
