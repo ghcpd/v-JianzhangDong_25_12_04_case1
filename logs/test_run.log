@@ -1,0 +1,36 @@
+
+===== Test run at 2025-12-04T10:04:15.286935 =====
+
+--- Running case_1.py ---
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\raptor-secondary\v-JianzhangDong_25_12_04_case1\tests\case_1.py", line 1, in <module>
+    from app.data_loader import load_csv, normalize_column
+ModuleNotFoundError: No module named 'app'
+Return code: 1
+
+===== Test run at 2025-12-04T10:06:38.752042 =====
+
+--- Running case_1.py ---
+
+===== Test run at 2025-12-04T10:08:31.977396 =====
+
+--- Running case_1.py ---
+
+===== Test run at 2025-12-04T10:12:41.020022 =====
+
+--- Running case_1.py ---
+
+===== Test run at 2025-12-04T10:14:10.605427 =====
+
+--- Running case_1.py ---
+Normalization OK: [-1.41421356 -0.70710678  0.        ]
+Return code: 0
+--- Running case_2.py ---
+[['Dependency', 'management', 'extremely', 'important', 'projects'], ['libraries', 'cause', 'production', 'issues']]
+
+Extracting:   0%|          | 0/2 [00:00<?, ?it/s]
+Extracting: 100%|██████████| 2/2 [00:00<00:00, 7449.92it/s]
+Return code: 0
+--- Running case_3.py ---
+XML Parsed: 123
+Return code: 0
