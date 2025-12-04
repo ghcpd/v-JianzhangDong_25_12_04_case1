@@ -1,0 +1,96 @@
+Actual environment location may have moved due to redirects, links or junctions.
+  Requested location: "C:\Users\V-JIAN~1\AppData\Local\Temp\project-env-iyrquc5e\env\Scripts\python.exe"
+  Actual location:    "C:\Users\v-jiandong\AppData\Local\Temp\project-env-iyrquc5e\env\Scripts\python.exe"
+Requirement already satisfied: pip in c:\users\v-jiandong\appdata\local\temp\project-env-iyrquc5e\env\lib\site-packages (25.2)
+Collecting pip
+  Using cached pip-25.3-py3-none-any.whl.metadata (4.7 kB)
+Collecting setuptools
+  Using cached setuptools-80.9.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting wheel
+  Using cached wheel-0.45.1-py3-none-any.whl.metadata (2.3 kB)
+Using cached pip-25.3-py3-none-any.whl (1.8 MB)
+Using cached setuptools-80.9.0-py3-none-any.whl (1.2 MB)
+Using cached wheel-0.45.1-py3-none-any.whl (72 kB)
+
+[notice] A new release of pip is available: 25.2 -> 25.3
+[notice] To update, run: C:\Users\v-jiandong\AppData\Local\Temp\project-env-iyrquc5e\env\Scripts\python.exe -m pip install --upgrade pip
+ERROR: To modify pip, please run the following command:
+C:\Users\v-jiandong\AppData\Local\Temp\project-env-iyrquc5e\env\Scripts\python.exe -m pip install --upgrade pip setuptools wheel
+Collecting numpy==1.26.4 (from -r D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\requirements.txt (line 1))
+  Downloading numpy-1.26.4.tar.gz (15.8 MB)
+     ---------------------------------------- 15.8/15.8 MB 4.2 MB/s  0:00:03
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Preparing metadata (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [21 lines of output]
+  + C:\Users\v-jiandong\AppData\Local\Temp\project-env-iyrquc5e\env\Scripts\python.exe C:\Users\v-jiandong\AppData\Local\Temp\pip-install-zdw860nu\numpy_789ac6d5600e4a35be920da77acf9b09\vendored-meson\meson\meson.py setup C:\Users\v-jiandong\AppData\Local\Temp\pip-install-zdw860nu\numpy_789ac6d5600e4a35be920da77acf9b09 C:\Users\v-jiandong\AppData\Local\Temp\pip-install-zdw860nu\numpy_789ac6d5600e4a35be920da77acf9b09\.mesonpy-ahoruehf -Dbuildtype=release -Db_ndebug=if-release -Db_vscrt=md --native-file=C:\Users\v-jiandong\AppData\Local\Temp\pip-install-zdw860nu\numpy_789ac6d5600e4a35be920da77acf9b09\.mesonpy-ahoruehf\meson-python-native-file.ini
+  The Meson build system
+  Version: 1.2.99
+  Source dir: C:\Users\v-jiandong\AppData\Local\Temp\pip-install-zdw860nu\numpy_789ac6d5600e4a35be920da77acf9b09
+  Build dir: C:\Users\v-jiandong\AppData\Local\Temp\pip-install-zdw860nu\numpy_789ac6d5600e4a35be920da77acf9b09\.mesonpy-ahoruehf
+  Build type: native build
+  Project name: NumPy
+  Project version: 1.26.4
+  WARNING: Failed to activate VS environment: Could not find C:\Program Files (x86)\Microsoft Visual Studio\Installer\vswhere.exe
+  
+  ..\meson.build:1:0: ERROR: Unknown compiler(s): [['icl'], ['cl'], ['cc'], ['gcc'], ['clang'], ['clang-cl'], ['pgcc']]
+  The following exception(s) were encountered:
+  Running `icl ""` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `cl /?` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `cc --version` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `gcc --version` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `clang --version` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `clang-cl /?` gave "[WinError 2] 系统找不到指定的文件。"
+  Running `pgcc --version` gave "[WinError 2] 系统找不到指定的文件。"
+  
+  A full log can be found at C:\Users\v-jiandong\AppData\Local\Temp\pip-install-zdw860nu\numpy_789ac6d5600e4a35be920da77acf9b09\.mesonpy-ahoruehf\meson-logs\meson-log.txt
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+
+[notice] A new release of pip is available: 25.2 -> 25.3
+[notice] To update, run: C:\Users\v-jiandong\AppData\Local\Temp\project-env-iyrquc5e\env\Scripts\python.exe -m pip install --upgrade pip
+error: metadata-generation-failed
+
+Encountered error while generating package metadata.
+
+See above for output.
+
+note: This is an issue with the package mentioned above, not pip.
+hint: See above for details.
+Warning: could not write to log at D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\logs\test_run.log: [Errno 13] Permission denied: 'D:\\vscoderprojects\\v-JianzhangDong_25_12_04_case1\\gpt-5-mini\\v-JianzhangDong_25_12_04_case1\\logs\\test_run.log'
+Running: C:\Users\V-JIAN~1\AppData\Local\Temp\project-env-iyrquc5e\env\Scripts\pip.exe install --upgrade pip setuptools wheel
+Running: C:\Users\V-JIAN~1\AppData\Local\Temp\project-env-iyrquc5e\env\Scripts\pip.exe install --no-cache-dir -r D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\requirements.txt
+Executing test: D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\tests\case_1.py
+Executing test: D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\tests\case_2.py
+Executing test: D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\tests\case_3.py
+Warning: could not append test results to D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\logs\test_run.log: [Errno 13] Permission denied: 'D:\\vscoderprojects\\v-JianzhangDong_25_12_04_case1\\gpt-5-mini\\v-JianzhangDong_25_12_04_case1\\logs\\test_run.log'
+== Test: D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\tests\case_1.py returncode=1
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\tests\case_1.py", line 1, in <module>
+    from app.data_loader import load_csv, normalize_column
+ModuleNotFoundError: No module named 'app'
+
+== Test: D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\tests\case_2.py returncode=1
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\tests\case_2.py", line 1, in <module>
+    from app.text_processor import extract_keywords
+ModuleNotFoundError: No module named 'app'
+
+== Test: D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\tests\case_3.py returncode=1
+Traceback (most recent call last):
+  File "D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\tests\case_3.py", line 1, in <module>
+    from app.visualizer import plot_histogram
+ModuleNotFoundError: No module named 'app'
+
+Test run complete. Logs written to D:\vscoderprojects\v-JianzhangDong_25_12_04_case1\gpt-5-mini\v-JianzhangDong_25_12_04_case1\logs\test_run.log
