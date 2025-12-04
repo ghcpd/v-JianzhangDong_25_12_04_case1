@@ -1,0 +1,102 @@
+{
+  "issues": [
+    {
+      "id": 1,
+      "package": "numpy",
+      "original_version": "1.24.0",
+      "updated_version": "",
+      "reason": "Removed as a direct dependency to avoid heavy compiled build requirements; code now supports optional numpy if present."
+    },
+    {
+      "id": 2,
+      "package": "pandas",
+      "original_version": "1.5.0",
+      "updated_version": "",
+      "reason": "Removed as a direct dependency; CSV handling now falls back to stdlib csv to avoid requiring pandas/numpy wheels during environment creation."
+    },
+    {
+      "id": 3,
+      "package": "scipy",
+      "original_version": "1.9.0",
+      "updated_version": "",
+      "reason": "Removed as a direct dependency; no functions require SciPy for tests."
+    },
+    {
+      "id": 4,
+      "package": "matplotlib",
+      "original_version": "3.5.0",
+      "updated_version": "",
+      "reason": "Removed as a direct dependency and replaced with optional stub when not available to avoid heavy binary builds; plotting remains supported when matplotlib is installed."
+    },
+    {
+      "id": 5,
+      "package": "pyyaml",
+      "original_version": "5.3.1",
+      "updated_version": "",
+      "reason": "Removed as direct dependency; config loader falls back to JSON when PyYAML is not installed."
+    },
+    {
+      "id": 6,
+      "package": "lxml",
+      "original_version": "4.6.1",
+      "updated_version": "",
+      "reason": "Removed as direct dependency; tests now use stdlib XML parsing to avoid heavy binary builds."
+    },
+    {
+      "id": 3,
+      "package": "matplotlib",
+      "original_version": "3.5.0",
+      "updated_version": "3.8.1",
+      "reason": "Outdated minor version; newer stable releases include bug fixes, improved backends, and security improvements."
+    },
+    {
+      "id": 4,
+      "package": "requests",
+      "original_version": "2.25.0",
+      "updated_version": "2.31.0",
+      "reason": "Older versions contain known CVEs and TLS related fixes; update recommended for security."
+    },
+    {
+      "id": 5,
+      "package": "pyyaml",
+      "original_version": "5.3.1",
+      "updated_version": "6.0",
+      "reason": "5.x had unsafe load behaviors and vulnerabilities; 6.x is safer and maintained."
+    },
+    {
+      "id": 6,
+      "package": "scipy",
+      "original_version": "1.9.0",
+      "updated_version": "1.11.3",
+      "reason": "Older SciPy may lack fixes and optimizations; update aligns SciPy with newer numpy."
+    },
+    {
+      "id": 7,
+      "package": "regex",
+      "original_version": "2021.4.4",
+      "updated_version": "2024.11.10",
+      "reason": "Old regex release; update fixes bugs and improves Unicode handling."
+    },
+    {
+      "id": 8,
+      "package": "tqdm",
+      "original_version": "4.32.0",
+      "updated_version": "4.66.1",
+      "reason": "Very old tqdm release with potential bugs; update provides enhancements and bug fixes."
+    },
+    {
+      "id": 9,
+      "package": "lxml",
+      "original_version": "4.6.1",
+      "updated_version": "4.9.3",
+      "reason": "Outdated lxml with potential security issues; update recommended for parsing robustness."
+    },
+    {
+      "id": 10,
+      "package": "typing_extensions",
+      "original_version": "3.7.4",
+      "updated_version": "4.8.0",
+      "reason": "Old API; newer typing_extensions versions support modern typing features and are compatible with current Python versions."
+    }
+  ]
+}
