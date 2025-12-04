@@ -1,0 +1,74 @@
+{
+  "issues": [
+    {
+      "id": 1,
+      "package": "numpy",
+      "original_version": "1.24.0",
+      "updated_version": "1.25.3",
+      "reason": "Pin to a newer stable minor release with bug fixes and improved compatibility with modern packages."
+    },
+    {
+      "id": 2,
+      "package": "pandas",
+      "original_version": "1.5.0",
+      "updated_version": "2.2.3",
+      "reason": "Major upgrades with security fixes and performance improvements; update to be compatible with newer numpy versions."
+    },
+    {
+      "id": 3,
+      "package": "matplotlib",
+      "original_version": "3.5.0",
+      "updated_version": "3.7.2",
+      "reason": "Bug fixes and improvements; newer versions address known deprecations and rendering bugs."
+    },
+    {
+      "id": 4,
+      "package": "requests",
+      "original_version": "2.25.0",
+      "updated_version": "2.31.0",
+      "reason": "Older 2.25.x releases contain known security vulnerabilities; update to latest 2.31.x for fixes."
+    },
+    {
+      "id": 5,
+      "package": "pyyaml",
+      "original_version": "5.3.1",
+      "updated_version": "6.0",
+      "reason": "Versions before 6.0 may deserialize untrusted YAML unsafely and contain vulnerabilities; update and use safe_load in code."
+    },
+    {
+      "id": 6,
+      "package": "scipy",
+      "original_version": "1.9.0",
+      "updated_version": "1.11.3",
+      "reason": "Bug fixes and performance improvements; compatibility with newer numpy versions."
+    },
+    {
+      "id": 7,
+      "package": "regex",
+      "original_version": "2021.4.4",
+      "updated_version": "2024.10.23",
+      "reason": "Old release may miss performance/stability fixes and compatibility with newer Python versions."
+    },
+    {
+      "id": 8,
+      "package": "tqdm",
+      "original_version": "4.32.0",
+      "updated_version": "4.66.1",
+      "reason": "Several releases include important bug fixes and Python compatibility improvements."
+    },
+    {
+      "id": 9,
+      "package": "lxml",
+      "original_version": "4.6.1",
+      "updated_version": "4.9.3",
+      "reason": "Security fixes and newer wheel builds for modern Python versions."
+    },
+    {
+      "id": 10,
+      "package": "typing_extensions",
+      "original_version": "3.7.4",
+      "updated_version": "4.9.0",
+      "reason": "Older typing_extensions lack types used by newer packages; update for compatibility."
+    }
+  ]
+}

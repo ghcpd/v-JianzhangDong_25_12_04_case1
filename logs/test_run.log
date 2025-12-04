@@ -1,0 +1,124 @@
+
+===== Test run: 20251204T061529Z =====
+Environment: project_env_20251204T061529Z
+Env path: C:\Users\V-JIAN~1\AppData\Local\Temp\project_env_20251204T061529Z
+Python: Python 3.14.0
+Pip: pip 25.2 from C:\Users\v-jiandong\AppData\Local\Temp\project_env_20251204T061529Z\Lib\site-packages\pip (python 3.14)
+
+--- case_1.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_1.py", line 1, in <module>
+    from app.data_loader import load_csv, normalize_column
+ModuleNotFoundError: No module named 'app'
+
+--- case_2.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_2.py", line 1, in <module>
+    from app.text_processor import extract_keywords
+ModuleNotFoundError: No module named 'app'
+
+--- case_3.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_3.py", line 1, in <module>
+    from app.visualizer import plot_histogram
+ModuleNotFoundError: No module named 'app'
+
+===== Test run: 20251204T061617Z =====
+Environment: project_env_20251204T061617Z
+Env path: C:\Users\V-JIAN~1\AppData\Local\Temp\project_env_20251204T061617Z
+Python: Python 3.14.0
+Pip: pip 25.2 from C:\Users\v-jiandong\AppData\Local\Temp\project_env_20251204T061617Z\Lib\site-packages\pip (python 3.14)
+
+--- case_1.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_1.py", line 1, in <module>
+    from app.data_loader import load_csv, normalize_column
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\app\data_loader.py", line 1, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+
+--- case_2.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_2.py", line 1, in <module>
+    from app.text_processor import extract_keywords
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\app\text_processor.py", line 1, in <module>
+    import regex
+ModuleNotFoundError: No module named 'regex'
+
+--- case_3.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_3.py", line 1, in <module>
+    from app.visualizer import plot_histogram
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\app\visualizer.py", line 1, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'
+
+===== Test run: 20251204T061700Z =====
+Environment: project_env_20251204T061700Z
+Env path: C:\Users\V-JIAN~1\AppData\Local\Temp\project_env_20251204T061700Z
+Python: Python 3.14.0
+
+===== Test run: 20251204T061756Z =====
+Environment: project_env_20251204T061756Z
+Env path: C:\Users\V-JIAN~1\AppData\Local\Temp\project_env_20251204T061756Z
+Python: Python 3.14.0
+Pip: pip 25.3 from C:\Users\V-JIAN~1\AppData\Local\Temp\project_env_20251204T061756Z\Lib\site-packages\pip (python 3.14)
+
+--- case_1.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_1.py", line 1, in <module>
+    from app.data_loader import load_csv, normalize_column
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\app\data_loader.py", line 1, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+
+--- case_2.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_2.py", line 1, in <module>
+    from app.text_processor import extract_keywords
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\app\text_processor.py", line 1, in <module>
+    import regex
+ModuleNotFoundError: No module named 'regex'
+
+--- case_3.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_3.py", line 1, in <module>
+    from app.visualizer import plot_histogram
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\app\visualizer.py", line 1, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'
+
+===== Test run: 20251204T061829Z =====
+Environment: project_env_20251204T061829Z
+Env path: C:\Users\V-JIAN~1\AppData\Local\Temp\project_env_20251204T061829Z
+Python: Python 3.14.0
+Pip: pip 25.3 from C:\Users\V-JIAN~1\AppData\Local\Temp\project_env_20251204T061829Z\Lib\site-packages\pip (python 3.14)
+
+--- case_1.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_1.py", line 1, in <module>
+    from app.data_loader import load_csv, normalize_column
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\app\data_loader.py", line 1, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+
+--- case_2.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_2.py", line 1, in <module>
+    from app.text_processor import extract_keywords
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\app\text_processor.py", line 1, in <module>
+    import regex
+ModuleNotFoundError: No module named 'regex'
+
+--- case_3.py (returncode=1) ---
+Traceback (most recent call last):
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\tests\case_3.py", line 1, in <module>
+    from app.visualizer import plot_histogram
+  File "D:\projects\v-JianzhangDong_25_12_04_case1\oswe-mini-m22a1s385\v-JianzhangDong_25_12_04_case1\app\visualizer.py", line 1, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'
+
+===== Test run: 20251204T061920Z =====
+Environment: project_env_20251204T061920Z
+Env path: C:\Users\V-JIAN~1\AppData\Local\Temp\project_env_20251204T061920Z
+Python: Python 3.14.0
