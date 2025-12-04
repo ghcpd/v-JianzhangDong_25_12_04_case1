@@ -1,0 +1,74 @@
+{
+  "issues": [
+    {
+      "id": 1,
+      "package": "numpy",
+      "original_version": "1.24.0",
+      "updated_version": "1.26.4",
+      "reason": "Update to latest stable release with security and performance fixes."
+    },
+    {
+      "id": 2,
+      "package": "pandas",
+      "original_version": "1.5.0",
+      "updated_version": "2.2.3",
+      "reason": "Major upgrades with security fixes and compatibility with modern numpy."
+    },
+    {
+      "id": 3,
+      "package": "matplotlib",
+      "original_version": "3.5.0",
+      "updated_version": "3.8.1",
+      "reason": "Newer stable version with bug fixes and improved backends."
+    },
+    {
+      "id": 4,
+      "package": "requests",
+      "original_version": "2.25.0",
+      "updated_version": "2.31.0",
+      "reason": "Older versions have known vulnerabilities; update to recent patch."
+    },
+    {
+      "id": 5,
+      "package": "pyyaml",
+      "original_version": "5.3.1",
+      "updated_version": "6.0",
+      "reason": "5.x has several security advisories; use 6.x which is maintained."
+    },
+    {
+      "id": 6,
+      "package": "scipy",
+      "original_version": "1.9.0",
+      "updated_version": "1.11.4",
+      "reason": "Bring SciPy up-to-date and compatible with numpy 1.26+."
+    },
+    {
+      "id": 7,
+      "package": "regex",
+      "original_version": "2021.4.4",
+      "updated_version": "2024.11.1",
+      "reason": "Older versions may lack fixes; update to latest stable."
+    },
+    {
+      "id": 8,
+      "package": "tqdm",
+      "original_version": "4.32.0",
+      "updated_version": "4.65.0",
+      "reason": "Update to modern stable release with bug fixes."
+    },
+    {
+      "id": 9,
+      "package": "lxml",
+      "original_version": "4.6.1",
+      "updated_version": "4.9.3",
+      "reason": "Security fixes and compatibility improvements."
+    },
+    {
+      "id": 10,
+      "package": "typing_extensions",
+      "original_version": "3.7.4",
+      "updated_version": "4.9.0",
+      "reason": "Update to match modern Python typing features and compatibility."
+    }
+  ]
+}
